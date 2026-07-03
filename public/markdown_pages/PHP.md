@@ -1,0 +1,3 @@
+**PHP** = **PHP: Hypertext Preprocessor**
+- [PHP Main Site](http://jp2.php.net/)
+- [日本PHPユーザー会](http://www.php.gr.jp)

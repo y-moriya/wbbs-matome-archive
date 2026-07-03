@@ -1,0 +1,1 @@
+[D329村](D329村.md)|老人 モーリッツ|[sheriff](sheriff.md)|BG<span style="color: #aaaaaa">死亡|BGCOLOR</span>

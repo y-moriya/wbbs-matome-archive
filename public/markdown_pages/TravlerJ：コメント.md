@@ -1,0 +1,1 @@
+[TravelerJ：コメント](TravelerJ：コメント.md) に移動しました(ページ名の誤字)
